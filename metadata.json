@@ -1,0 +1,5 @@
+{
+  "name": "Base64 图片转换器 (Base64 to Image)",
+  "description": "一个功能强大的 Base64 字符串转图片工具，支持一键转换、下载、以及使用 Gemini AI 进行图片内容分析。",
+  "requestFramePermissions": []
+}
